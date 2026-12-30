@@ -7,7 +7,7 @@
 [![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/SongRec-AppImage)](https://github.com/pkgforge-dev/SongRec-AppImage/releases/latest)
 
 <p align="center">
-  <img src="https://github.com/marin-m/SongRec/blob/main/packaging/rootfs/usr/share/icons/hicolor/256x256/re.fossplant.songrec.png" width="128" />
+  <img src="https://raw.githubusercontent.com/marin-m/SongRec/refs/heads/main/songrec/assets/icons/hicolor/128x128/apps/re.fossplant.songrec.png" width="128" />
 </p>
 
 
